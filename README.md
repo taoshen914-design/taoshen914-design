@@ -22,7 +22,7 @@
 *   Discord: [加入社区](https://discord.gg/rgJBDhAs)
 *   Bilibili: [登2Candy涛哥320](https://b23.tv/ZKcyf8S)
 *   X (Twitter): [@shentao320](https://x.com/shentao320)
-*   YouTube: [待补充](#)
+*   YouTube: [登2Candy涛哥320](https://youtube.com/channel/UCqH3iKmhd-d79-MxfmFOmSw)
 
 ---
 
@@ -50,4 +50,4 @@ Hi! I'm taoshen914-design. I build free and practical open-source AI tools.
 *   Discord: [Join Community](https://discord.gg/rgJBDhAs)
 *   Bilibili: [登2Candy涛哥320](https://b23.tv/ZKcyf8S)
 *   X (Twitter): [@shentao320](https://x.com/shentao320)
-*   YouTube: [TBD](#)
+*   YouTube: [登2Candy涛哥320](https://youtube.com/channel/UCqH3iKmhd-d79-MxfmFOmSw)
