@@ -10,6 +10,8 @@
     *   **简介**：邮箱工具。结合 Gmail 和 Gemini 的自动回复模板。
 *   **[qq-mail-ai-reply](https://github.com/taoshen914-design/qq-mail-ai-reply)**
     *   **简介**：QQ 邮箱 AI 自动回复。基于官方 IMAP/SMTP，支持白名单与限额控制。
+*   **[wecom-gemini-bridge](https://github.com/taoshen914-design/wecom-gemini-bridge)**
+    *   **简介**：微信插件类。企业微信自建应用 × Gemini 免费算力桥，验签解密、异步回复、零依赖。
 
 #### 🗺️ 规划中
 
